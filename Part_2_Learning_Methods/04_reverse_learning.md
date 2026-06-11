@@ -63,5 +63,5 @@ Khi đối mặt với một kiến trúc quá lớn (ví dụ: Hadoop, Spark), 
 
 ---
 ## 📚 Tài liệu Tham khảo
-- **Eilam, B., & Aharon, I. (2003).** *Students' Planning in the Process of Self-Regulated Learning.* (Ứng dụng của Reverse Engineering - Tư duy ngược trong quá trình phân tích và học tập hệ thống phức tạp).
-- **Rosenthal, Casey, et al. (2020).** *Chaos Engineering: System Resiliency in Practice.* O'Reilly Media. (Nguyên lý phá hoại có chủ đích để khám phá ra giới hạn vật lý và logic của kiến trúc).
+- **Chikofsky, E. J., & Cross, J. H. (1990).** *Reverse Engineering and Design Recovery: A Taxonomy.* IEEE Software, 7(1), 13-17. (Nghiên cứu kinh điển của IEEE định nghĩa về Dịch ngược Kiến trúc và Khôi phục Thiết kế trong công nghệ phần mềm).
+- **Rosenthal, C., et al. (2020).** *Chaos Engineering: System Resiliency in Practice.* O'Reilly Media. (Nguyên lý phá hoại có chủ đích để khám phá ra giới hạn vật lý và logic của các hệ thống phân tán).

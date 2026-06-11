@@ -77,5 +77,5 @@ Thiên tài không phải là bẩm sinh. Thiên tài (ở mức độ vật lý
 
 ---
 ## 📚 Tài liệu Tham khảo
-- **Newport, C. (2016).** *Deep Work: Rules for Focused Success in a Distracted World.* Grand Central Publishing. (Phân tích chi phí Overhead cực độ của hành vi Context Switching).
-- **Posner, M. I., & Petersen, S. E. (1990).** *The Attention System of the Human Brain.* Annual Review of Neuroscience. (Giải phẫu 3 mạng lưới sự chú ý: Alerting, Orienting, và Executive Control).
+- **Newport, C. (2016).** *Deep Work: Rules for Focused Success in a Distracted World.* Grand Central Publishing. (Phân tích chi phí Cặn chú ý - Attention Residue và Overhead của hành vi Context Switching).
+- **Posner, M. I., & Petersen, S. E. (1990).** *The Attention System of the Human Brain.* Annual Review of Neuroscience. (Giải phẫu 3 mạng lưới sự chú ý vật lý của não: Alerting, Orienting, và Executive Control).

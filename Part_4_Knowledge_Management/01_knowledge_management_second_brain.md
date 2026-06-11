@@ -79,7 +79,7 @@ Khi hệ thống sập lúc 3 giờ sáng, bạn không tốn tài nguyên PFC (
 
 ---
 ## 📚 Tài liệu Tham khảo
-- **Clark, A., & Chalmers, D. (1998).** *The Extended Mind.* Analysis, 58(1), 7-19. (Cơ sở triết học thần kinh về việc xả tải nhận thức ra môi trường vật lý ngoại vi).
+- **Clark, A., & Chalmers, D. (1998).** *The Extended Mind.* Analysis, 58(1), 7-19. (Cơ sở triết học thần kinh về việc xả tải nhận thức ra môi trường vật lý ngoại vi / Cỗ máy Turing).
 - **Ahrens, S. (2017).** *How to Take Smart Notes.* (Giải phẫu hệ thống Graph Database phi tuyến tính *Zettelkasten* của Niklas Luhmann).
 - **Forte, T. (2022).** *Building a Second Brain.* Atria Books. (Khung thiết kế kiến trúc vòng đời dữ liệu C.O.D.E và cấu trúc lưu trữ hành động P.A.R.A).
-- **Shannon, C. E. (1948).** *A Mathematical Theory of Communication.* (Định luật nền tảng của thuật toán nén thông tin, nén nhiễu (noise) và khái niệm Entropy để tối ưu hóa tri thức cốt lõi).
+- **Shannon, C. E. (1948).** *A Mathematical Theory of Communication.* Bell System Technical Journal. (Định luật nền tảng của thuật toán nén thông tin, xử lý nhiễu và khái niệm Entropy).

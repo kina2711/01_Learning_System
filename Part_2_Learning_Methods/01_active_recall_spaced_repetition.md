@@ -72,5 +72,5 @@ Một kỹ sư duy trì thói quen review Anki 15 phút mỗi ngày sẽ xây d�
 
 ---
 ## 📚 Tài liệu Tham khảo
-- **Brown, P. C., Roediger, H. L., & McDaniel, M. A. (2014).** *Make It Stick: The Science of Successful Learning.* Belknap Press. (Chứng minh sự thất bại của việc đọc thụ động và sức mạnh của Truy xuất Chủ động).
-- **Karpicke, J. D., & Roediger, H. L. (2008).** *The Critical Importance of Retrieval for Learning.* Science. (Thuật toán Spaced Repetition và tác động của nó tới đường cong Ebbinghaus).
+- **Brown, P. C., Roediger, H. L., & McDaniel, M. A. (2014).** *Make It Stick: The Science of Successful Learning.* Belknap Press. (Nghiên cứu bác bỏ sự hiệu quả của việc đọc thụ động và chứng minh sức mạnh của Truy xuất Chủ động).
+- **Karpicke, J. D., & Roediger, H. L. (2008).** *The Critical Importance of Retrieval for Learning.* Science. (Thử nghiệm thực chứng chứng minh Thuật toán Spaced Repetition và tác động của nó tới trí nhớ dài hạn).

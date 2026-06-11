@@ -61,4 +61,4 @@ Sự tra tấn nhận thức (Cognitive friction) này khiến người Junior c
 ---
 ## 📚 Tài liệu Tham khảo
 - **Kolb, D. A. (1984).** *Experiential Learning: Experience as the Source of Learning and Development.* Prentice-Hall. (Vòng lặp học tập qua Trải nghiệm, suy ngẫm, trừu tượng hóa và thử nghiệm).
-- **Piaget, J. (1936).** *Origins of Intelligence in the Child.* (Thuyết Kiến tạo - Constructivism: Tri thức không thể bị "copy", nó phải được chủ thể tự biên dịch và xây dựng lại).
+- **Papert, S. (1980).** *Mindstorms: Children, Computers, and Powerful Ideas.* Basic Books. (Nền tảng của Thuyết Kiến tạo trong Khoa học Máy tính - Constructionism: Tri thức phải được người học tự tay "lập trình" và xây dựng lại).

@@ -81,5 +81,5 @@ Nếu bạn không duyệt cái DAG này đến tận Node Gốc (Root Cause), l
 ---
 ## 📚 Tài liệu Tham khảo
 - **Kahneman, D. (2011).** *Thinking, Fast and Slow.* Farrar, Straus and Giroux. (Giải phẫu kiến trúc System 1 / System 2 và cơ chế sinh ra Thiên kiến Xác nhận - Confirmation Bias).
-- **LeDoux, J. (1996).** *The Emotional Brain: The Mysterious Underpinnings of Emotional Life.* Simon & Schuster. (Khám phá về quá trình "Cướp quyền điều khiển" của Amygdala qua The Low Road).
-- **Popper, K. (1959).** *The Logic of Scientific Discovery.* (Sức mạnh của Thuyết Có thể sai - Falsification trong Phương pháp Khoa học và Tư duy Phản biện).
+- **LeDoux, J. (1996).** *The Emotional Brain: The Mysterious Underpinnings of Emotional Life.* Simon & Schuster. (Khám phá về quá trình "Cướp quyền điều khiển" của Amygdala qua The Low Road và The High Road).
+- **Popper, K. (1959).** *The Logic of Scientific Discovery.* (Nguyên lý Thuyết Có thể sai - Falsification trong Phương pháp Khoa học và Tư duy Phản biện).

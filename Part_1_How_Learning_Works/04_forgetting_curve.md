@@ -79,5 +79,5 @@ Sự kỳ diệu của sinh lý học là: Cứ mỗi lần bạn chặn đứng
 
 ---
 ## 📚 Tài liệu Tham khảo
-- **Ebbinghaus, H. (1885).** *Memory: A Contribution to Experimental Psychology.* (Người đầu tiên khám phá và định lượng hóa Đường cong Lãng quên theo thời gian).
-- **Paus, T., et al. (2008).** *Why do we sleep? The role of Microglia in synaptic pruning.* (Khám phá về vai trò của tế bào Microglia trong việc dọn rác và cắt tỉa synapse khi ngủ - Cơ chế LRU Cache Eviction).
+- **Ebbinghaus, H. (1885).** *Memory: A Contribution to Experimental Psychology.* (Công trình đầu tiên khám phá và toán học hóa Đường cong Lãng quên theo thời gian).
+- **Tononi, G., & Cirelli, C. (2014).** *Sleep and the Price of Plasticity: From Synaptic and Cellular Homeostasis to Memory Consolidation and Integration.* Neuron, 81(1), 12-34. (Thuyết Cân bằng Nội môi Synapse - SHY: Chứng minh vai trò của giấc ngủ trong việc dọn dẹp và cắt tỉa các kết nối thần kinh yếu / LRU Cache Eviction).

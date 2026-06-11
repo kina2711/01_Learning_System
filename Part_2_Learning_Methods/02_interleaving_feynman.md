@@ -67,4 +67,4 @@ Kết hợp Interleaving và Kỹ thuật Feynman, bạn sẽ có một bộ vi 
 ---
 ## 📚 Tài liệu Tham khảo
 - **Feynman, R. P. (1985).** *Surely You're Joking, Mr. Feynman!* (Phương pháp chưng cất và giải thích kiến thức bằng ngôn ngữ nguyên thủy để lột trần Illusion of Competence).
-- **Rohrer, D. (2012).** *Interleaving Helps Students Distinguish Among Similar Concepts.* Educational Psychology Review. (Sức mạnh của việc học đan xen, cơ chế "Gây nhiễu có chủ đích" tương đương với Gradient Descent trong AI).
+- **Rohrer, D. (2012).** *Interleaving Helps Students Distinguish Among Similar Concepts.* Educational Psychology Review. (Nghiên cứu về sức mạnh của việc học đan xen, cơ chế "Gây nhiễu có chủ đích" để tăng cường khả năng phân loại khuôn mẫu).

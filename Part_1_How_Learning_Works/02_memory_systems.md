@@ -75,5 +75,5 @@ Là một kiến trúc sư của chính não bộ mình, bạn phải thiết k�
 
 ---
 ## 📚 Tài liệu Tham khảo
-- **Baddeley, A., & Hitch, G. (1974).** *Working Memory.* Psychology of Learning and Motivation. (Giải phẫu giới hạn L1 Cache sinh học: Central Executive, Phonological Loop).
-- **Atkinson, R. C., & Shiffrin, R. M. (1968).** *Human Memory: A Proposed System and its Control Processes.* (Mô hình luân chuyển dữ liệu từ Sensory Memory -> Working Memory -> Long-term Memory).
+- **Baddeley, A., & Hitch, G. (1974).** *Working Memory.* Psychology of Learning and Motivation. (Nghiên cứu gốc định nghĩa lại L1 Cache sinh học: Central Executive, Phonological Loop, và Visuospatial Sketchpad).
+- **Atkinson, R. C., & Shiffrin, R. M. (1968).** *Human Memory: A Proposed System and its Control Processes.* (Mô hình đa tầng luân chuyển dữ liệu kinh điển: Sensory Memory -> Working Memory -> Long-term Memory).

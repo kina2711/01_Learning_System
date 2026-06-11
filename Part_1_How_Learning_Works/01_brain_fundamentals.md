@@ -115,5 +115,5 @@ Khi hiểu thấu đáo những điều này, việc học không còn là một
 
 ---
 ## 📚 Tài liệu Tham khảo
-- **Hebb, D. O. (1949).** *The Organization of Behavior: A Neuropsychological Theory.* Wiley. (Định luật Hebb: "Neurons that fire together, wire together" - Nền tảng vật lý của Neuroplasticity).
-- **Huberman, A.** *Neuroplasticity & How to Rewire Your Brain.* (Cơ chế hoạt động của Axon, Dendrites và vai trò của Acetylcholine trong việc mở cổng ghi nhớ).
+- **Hebb, D. O. (1949).** *The Organization of Behavior: A Neuropsychological Theory.* Wiley. (Khởi nguồn của định luật Hebbian: "Neurons that fire together, wire together" - Nền tảng vật lý của Neuroplasticity).
+- **Kandel, E. R. (2001).** *The Molecular Biology of Memory Storage: A Dialogue Between Genes and Synapses.* Science, 294(5544), 1030-1038. (Nghiên cứu đạt giải Nobel về cơ chế sinh học phân tử của trí nhớ, LTP, và cách quá trình học tập thay đổi vật lý cấu trúc nơ-ron).

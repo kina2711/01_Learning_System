@@ -78,5 +78,5 @@ Là một Kỹ sư Hệ thống, bạn quản lý RAM cho Kubernetes như thế 
 
 ---
 ## 📚 Tài liệu Tham khảo
-- **Sweller, J. (1988).** *Cognitive Load During Problem Solving: Effects on Learning.* Cognitive Science. (Lý thuyết cốt lõi về Tải lượng Nhận thức, phân chia Intrinsic, Extraneous và Germane Load).
-- **Van Merriënboer, J. J. G., & Sweller, J. (2005).** *Cognitive Load Theory and Complex Learning.* Educational Psychology Review. (Ứng dụng Cognitive Load vào việc thiết kế cấu trúc bài giảng kỹ thuật).
+- **Sweller, J. (1988).** *Cognitive Load During Problem Solving: Effects on Learning.* Cognitive Science. (Công trình gốc thiết lập Thuyết Tải lượng Nhận thức, phân chia thành Intrinsic, Extraneous và Germane Load).
+- **Van Merriënboer, J. J. G., & Sweller, J. (2005).** *Cognitive Load Theory and Complex Learning.* Educational Psychology Review. (Ứng dụng lý thuyết Cognitive Load vào việc thiết kế cấu trúc đào tạo kỹ thuật phức tạp).

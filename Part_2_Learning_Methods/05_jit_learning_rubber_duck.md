@@ -43,5 +43,5 @@ Quá trình chuyển từ "Ý nghĩ trừu tượng" sang "Cấu trúc Ngôn ng�
 
 ---
 ## 📚 Tài liệu Tham khảo
-- **Ohno, T. (1988).** *Toyota Production System: Beyond Large-Scale Production.* Productivity Press. (Triết lý Just-In-Time: Loại bỏ sự lãng phí của việc tích trữ hàng tồn kho / kiến thức "Just-In-Case").
-- **Hunt, A., & Thomas, D. (1999).** *The Pragmatic Programmer.* Addison-Wesley. (Nguồn gốc của phương pháp Rubber Duck Debugging và cơ chế bắt lỗi logic của vùng ngôn ngữ Broca).
+- **Ohno, T. (1988).** *Toyota Production System: Beyond Large-Scale Production.* Productivity Press. (Triết lý Just-In-Time: Loại bỏ sự lãng phí của việc tích trữ kiến thức "Just-In-Case").
+- **Hunt, A., & Thomas, D. (1999).** *The Pragmatic Programmer.* Addison-Wesley. (Định nghĩa phương pháp Rubber Duck Debugging và tầm quan trọng của việc serialize ý nghĩ thành ngôn ngữ vật lý).
