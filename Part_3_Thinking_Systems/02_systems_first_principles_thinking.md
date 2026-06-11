@@ -70,3 +70,10 @@ Trí tuệ kỹ thuật (Engineering Mastery) không phải là việc áp dụn
 2. **Bottom-Up (First Principles - Zoom In):** Ngay khi đã tìm thấy Điểm tắc nghẽn, lập tức khóa tọa độ, lao như một viên đạn xuyên thủng mọi lớp Trừu tượng để xuống đáy của Vật lý (Memory, Disk I/O, Cache Lines). Bẻ gãy các rào cản Framework, viết lại cấu trúc dữ liệu theo đúng kích thước L1 Cache của CPU (Data Locality) để lấy lại hiệu suất tính bằng nano-giây.
 
 Sự giao thoa giữa Lý thuyết Hỗn loạn ở tầng Vĩ mô và Vật lý Cơ học ở tầng Vi mô chính là Đạo (The Way) của một Kỹ sư Hệ thống.
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Spolsky, J. (2002).** *The Law of Leaky Abstractions.* Joel on Software. (Định luật rò rỉ của mọi lớp trừu tượng trong Khoa học Máy tính - Nền tảng buộc kỹ sư phải đục xuống First Principles).
+- **Wiener, N. (1948).** *Cybernetics: Or Control and Communication in the Animal and the Machine.* (Lý thuyết Hệ thống Điều khiển học và sự hủy diệt của các Vòng lặp phản hồi dương).
+- **Meadows, D. H. (2008).** *Thinking in Systems: A Primer.* Chelsea Green Publishing. (Sự khác biệt giữa tư duy tuyến tính và tư duy hệ thống, thuộc tính đột sinh của mạng lưới).

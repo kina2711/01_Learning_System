@@ -76,3 +76,10 @@ Nếu bạn không duyệt cái DAG này đến tận Node Gốc (Root Cause), l
 1. **Nguyên tắc "Bàn tay rời khỏi bàn phím" (Hands-off Keyboard Rule):** Khi có sự cố nghiêm trọng, hành động đầu tiên của bạn KHÔNG PHẢI là gõ lệnh. Hành động đầu tiên là khoanh tay lại, hít một hơi thật sâu trong 10 giây. Thao tác hít thở sâu kích hoạt dây thần kinh Phế vị (Vagus Nerve), tiết ra Acetylcholine làm giảm nhịp tim, cưỡng chế tắt hệ thống Amygdala và khởi động lại Vỏ não Trán trước (PFC). 
 2. **Luôn đo lường, Không đoán mò (Profile, Don't Guess):** Đoán mò là bản năng của System 1. Để triệt tiêu nó, bạn phải dùng "Dữ liệu cứng" (Hard Data). Dùng Profiler, Flame Graphs, Tracing Tools (Jaeger/Zipkin). Dữ liệu cứng là công cụ duy nhất đủ sức mạnh vật lý để đâm thủng ảo giác của Confirmation Bias.
 3. **Phân tách Nhân quả (Decoupling Correlation vs Causation):** Sự kiện A xảy ra cùng lúc với sự kiện B không có nghĩa A gây ra B (Correlation does not imply Causation). Hệ thống sập ngay sau khi bạn deploy bản cập nhật Docker. Đừng lập tức revert (hoàn tác) bản Docker. Có thể cronjob backup database chạy định kỳ lúc 12h đêm đã khóa toàn bộ Table, gây ra sập hệ thống, hoàn toàn trùng hợp với lúc bạn deploy. Hãy tìm Bằng chứng Nhân quả (Causal Evidence) trước khi kết luận.
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Kahneman, D. (2011).** *Thinking, Fast and Slow.* Farrar, Straus and Giroux. (Giải phẫu kiến trúc System 1 / System 2 và cơ chế sinh ra Thiên kiến Xác nhận - Confirmation Bias).
+- **LeDoux, J. (1996).** *The Emotional Brain: The Mysterious Underpinnings of Emotional Life.* Simon & Schuster. (Khám phá về quá trình "Cướp quyền điều khiển" của Amygdala qua The Low Road).
+- **Popper, K. (1959).** *The Logic of Scientific Discovery.* (Sức mạnh của Thuyết Có thể sai - Falsification trong Phương pháp Khoa học và Tư duy Phản biện).

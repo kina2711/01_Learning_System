@@ -71,3 +71,9 @@ Là một kiến trúc sư của chính não bộ mình, bạn phải thiết k�
 1. **Offloading (Xả tải Working Memory ra ngoài):** Bạn không bao giờ được dùng đầu óc để "nhớ" công việc. Bộ não sinh ra để tạo ra ý tưởng, không phải để lưu trữ. Hãy đẩy mọi tên biến, kiến trúc, luồng logic ra giấy, whiteboard, hoặc dùng Zettelkasten/Second Brain. Việc vẽ sơ đồ ra giấy chính là động tác **mở rộng Working Memory ra môi trường vật lý (Extended Mind)**, giải phóng 4 slots quý giá của vỏ não trán trước để chạy các thuật toán suy luận.
 2. **Quản trị Dopamine (The Dopamine Detox):** Mỗi khi bạn lướt TikTok hoặc check Facebook, bạn đang bắn những phát đạn Dopamine giả mạo vào não bộ, làm hỏng hệ thống Lọc Nhiễu của vỏ não trán trước. Trạng thái "Brain Fog" (Sương mù nhận thức) chính là hậu quả của việc Dopamine Receptors bị lờn, khiến Working Memory mở toang cửa cho mọi suy nghĩ rác tràn vào.
 3. **The 4-Slot Rule for Code Quality (Clean Code):** Lý do vĩ đại nhất của việc viết Clean Code và SOLID Principles không nằm ở tính thẩm mỹ. Nó nằm ở giới hạn sinh lý của con người. Nếu một hàm (Function) làm quá nhiều việc (vi phạm Single Responsibility), hoặc chứa quá 4 tham số, nó sẽ ngay lập tức **đánh sập Working Memory** của bất kỳ kỹ sư nào bảo trì nó sau này. Bạn viết hàm ngắn gọn để bảo vệ bộ nhớ L1 của người đọc.
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Baddeley, A., & Hitch, G. (1974).** *Working Memory.* Psychology of Learning and Motivation. (Giải phẫu giới hạn L1 Cache sinh học: Central Executive, Phonological Loop).
+- **Atkinson, R. C., & Shiffrin, R. M. (1968).** *Human Memory: A Proposed System and its Control Processes.* (Mô hình luân chuyển dữ liệu từ Sensory Memory -> Working Memory -> Long-term Memory).

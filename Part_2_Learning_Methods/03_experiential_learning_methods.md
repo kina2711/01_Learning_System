@@ -56,3 +56,9 @@ Sự tra tấn nhận thức (Cognitive friction) này khiến người Junior c
 1. **Tỷ lệ 20/80 (Tiêu thụ vs Kiến tạo):** Chỉ dành 20% thời gian để xem Tutorial (Để biết Syntax cơ bản và Best Practices). 80% thời gian còn lại, hãy tắt màn hình video đi và TỰ VIẾT LẠI ứng dụng đó bằng trí nhớ, hoặc sửa đổi nó thành một ứng dụng khác hẳn.
 2. **Quy tắc Bàn tay bẩn (Dirty Hands Rule):** Mã nguồn không thuộc về người gõ ra nó. Mã nguồn thuộc về người đã trải qua quá trình sửa lỗi (Debugging) nó. Khi copy code trên StackOverflow, đừng copy paste. Hãy tự gõ lại từng dòng một. Khi gõ, ép não phải thực hiện quá trình Conceptualization: *"Tại sao gã này lại dùng HashMap ở đây?"*.
 3. **Học qua Cú sốc (Shock-driven Learning):** Đừng bắt đầu bằng việc đọc lý thuyết. Hãy bắt đầu bằng cách tải một dự án cực khó về, cố gắng chạy nó, nhìn nó sập và bắn ra 100 dòng Stacktrace lỗi đỏ chót. Nỗi hoang mang khi nhìn đống Stacktrace đó sẽ khoét những cái lỗ sâu hoắm vào nhận thức của bạn, chuẩn bị sẵn màng nơ-ron để hấp thụ lý thuyết một cách điên cuồng ở bước tiếp theo.
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Kolb, D. A. (1984).** *Experiential Learning: Experience as the Source of Learning and Development.* Prentice-Hall. (Vòng lặp học tập qua Trải nghiệm, suy ngẫm, trừu tượng hóa và thử nghiệm).
+- **Piaget, J. (1936).** *Origins of Intelligence in the Child.* (Thuyết Kiến tạo - Constructivism: Tri thức không thể bị "copy", nó phải được chủ thể tự biên dịch và xây dựng lại).

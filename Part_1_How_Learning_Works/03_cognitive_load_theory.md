@@ -74,3 +74,9 @@ Là một Kỹ sư Hệ thống, bạn quản lý RAM cho Kubernetes như thế 
 
 ### Nguyên tắc 3: Tối đa hóa Tải lượng Hữu ích (Maximize Germane Load)
 - **The Feynman Technique:** Nhờ một người không biết gì về IT ngồi nghe bạn giải thích cơ chế của Kubernetes. Khi bạn phải nặn óc ra để diễn dịch kiến thức trừu tượng thành các ví dụ đời thường (ví dụ: "K8s giống như bến cảng, container là thùng hàng"), não bộ bạn đang đốt cháy Tải lượng Hữu ích ở mức tối đa để gắn kết kiến thức mới với mạng lưới thần kinh có sẵn. Quá trình này đẩy ion Magie ra khỏi thụ thể NMDA (như đã học ở Chương 1), và khắc sâu kiến thức vào DNA của bạn mãi mãi.
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Sweller, J. (1988).** *Cognitive Load During Problem Solving: Effects on Learning.* Cognitive Science. (Lý thuyết cốt lõi về Tải lượng Nhận thức, phân chia Intrinsic, Extraneous và Germane Load).
+- **Van Merriënboer, J. J. G., & Sweller, J. (2005).** *Cognitive Load Theory and Complex Learning.* Educational Psychology Review. (Ứng dụng Cognitive Load vào việc thiết kế cấu trúc bài giảng kỹ thuật).

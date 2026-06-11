@@ -111,3 +111,9 @@ Với tư cách là những kỹ sư hiểu về máy móc, khi đã thấu tri�
 2. **Bắt buộc phải lặp lại ngắt quãng (Spaced Repetition):** Để ngăn chặn đội quân dọn rác Microglia ăn mất kiến thức của bạn, bạn bắt buộc phải tạo ra một xung điện (Heartbeat) định kỳ chạy qua khớp thần kinh đó. Mỗi lần bạn ép não chủ động nhớ lại (Active Recall), bạn tạo ra một xung điện $+40$ mV, báo hiệu cho Microglia: *"Lộ trình này vẫn đang được sử dụng, cấm tháo dỡ"*. Việc ôn tập (Review) ngay trước lúc đi ngủ hoặc vài ngày sau đó là chiến lược "giữ băng thông" rẻ nhất và hiệu quả nhất.
 
 Khi hiểu thấu đáo những điều này, việc học không còn là một cuộc đấu tranh của ý chí (Willpower). Nó trở thành một bài toán Kỹ thuật Tối ưu hóa (Engineering Optimization Problem).
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Hebb, D. O. (1949).** *The Organization of Behavior: A Neuropsychological Theory.* Wiley. (Định luật Hebb: "Neurons that fire together, wire together" - Nền tảng vật lý của Neuroplasticity).
+- **Huberman, A.** *Neuroplasticity & How to Rewire Your Brain.* (Cơ chế hoạt động của Axon, Dendrites và vai trò của Acetylcholine trong việc mở cổng ghi nhớ).

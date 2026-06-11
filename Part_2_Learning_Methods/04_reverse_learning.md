@@ -59,3 +59,9 @@ Khi nhìn vào `test_user_cannot_login_with_expired_token()`, não bộ bạn đ
 
 ### 2. Stacktrace Debugging
 Khi đối mặt với một kiến trúc quá lớn (ví dụ: Hadoop, Spark), đừng cố đọc từng hàm. Hãy viết một đoạn script nhỏ ép framework ném ra Exception. Bật chế độ Debug lên và đọc ngược cái **Call Stack (Stacktrace)** từ dòng báo lỗi cuối cùng lên trên cùng. Cái Stacktrace đó chính là cái bản đồ địa lý thực tế (Topology) của hệ thống. Bạn đang lần theo dòng điện của nơ-ron từ Output ngược về Input.
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Eilam, B., & Aharon, I. (2003).** *Students' Planning in the Process of Self-Regulated Learning.* (Ứng dụng của Reverse Engineering - Tư duy ngược trong quá trình phân tích và học tập hệ thống phức tạp).
+- **Rosenthal, Casey, et al. (2020).** *Chaos Engineering: System Resiliency in Practice.* O'Reilly Media. (Nguyên lý phá hoại có chủ đích để khám phá ra giới hạn vật lý và logic của kiến trúc).

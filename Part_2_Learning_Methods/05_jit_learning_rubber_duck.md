@@ -39,3 +39,9 @@ Nhưng khi bạn sử dụng miệng để tạo ra Âm thanh (Vocalizing), mộ
 Quá trình chuyển từ "Ý nghĩ trừu tượng" sang "Cấu trúc Ngôn ngữ vật lý" buộc bộ não phải chạy qua một trình Serialize (Tuần tự hóa) cực kỳ nghiêm ngặt. Khi bạn phát âm chữ "So sánh", tai bạn nghe thấy âm thanh đó, truyền ngược về vùng Wernicke. Wernicke kiểm tra đối chiếu (Cross-check) với hình ảnh thị giác (Dấu `=` trên màn hình). Sự bất đồng bộ (Mismatch) giữa âm thanh "So sánh" và hình ảnh "Gán giá trị" tạo ra một Exception trong não bộ. Bug bị bắt (Caught).
 
 > **Engineering Analogy:** Nghĩ trong đầu giống như chạy code ẩn (Silent mode). Lỗi logic bị vùi lấp. Hành động nói chuyện với Vịt Cao Su chính là bạn đang đặt cờ **`Verbose Logging (Hoặc STDOUT Trace)`**. Bằng cách ép hệ thống in ra từng bước thực thi (Print statement) dưới dạng ngôn ngữ âm thanh, các lỗi tiềm ẩn bị phơi bày ra ánh sáng mặt trời. Lần tới, nếu bế tắc, đừng đọc thầm. Hãy giải thích dòng code đó to thành tiếng. Con Vịt sẽ chữa lành hệ thống của bạn.
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Ohno, T. (1988).** *Toyota Production System: Beyond Large-Scale Production.* Productivity Press. (Triết lý Just-In-Time: Loại bỏ sự lãng phí của việc tích trữ hàng tồn kho / kiến thức "Just-In-Case").
+- **Hunt, A., & Thomas, D. (1999).** *The Pragmatic Programmer.* Addison-Wesley. (Nguồn gốc của phương pháp Rubber Duck Debugging và cơ chế bắt lỗi logic của vùng ngôn ngữ Broca).

@@ -75,3 +75,9 @@ Sự kỳ diệu của sinh lý học là: Cứ mỗi lần bạn chặn đứng
 1. **Đừng chống lại LRU, hãy hợp tác với nó:** Bạn KHÔNG CẦN nhớ mọi thứ. Hãy để bộ não xóa đi các API syntax chết. Lấp đầy khoảng trống đó bằng một hệ thống ngoại vi không bao giờ quên: **Second Brain (Zettelkasten) hoặc GitHub Library**. Hãy dùng não để suy luận hệ thống (System Design), và dùng GitHub để lưu trữ syntax.
 2. **Ping Server của bạn (Flashcards / Anki):** Đối với những kiến thức cốt lõi không thể quên (First Principles, Data Structures, Git commands, Vim shortcuts), bạn phải thiết lập một hệ thống Spaced Repetition (Ví dụ dùng Anki). Anki chính là cái Cronjob chạy tự động, báo cho bạn biết hôm nay cái khớp thần kinh nào đang chuẩn bị bị Microglia tiêu diệt để bạn kịp thời Ping cứu sống nó.
 3. **Cường độ Ping (Active Recall):** Nếu bạn chỉ đọc lại (Passive Review), điện thế tạo ra không đủ ngưỡng $-55$ mV, sẽ không có tác dụng củng cố biến $S$. Bạn bắt buộc phải **Che đáp án đi và tự nặn óc nhớ lại (Active Recall)**. Việc nặn óc này gây ra cảm giác "đau đớn" về mặt nhận thức, nhưng đó chính là dấu hiệu vật lý của dòng điện đang khó nhọc xuyên qua một rễ nơ-ron cũ kỹ, tái kích hoạt lại quá trình LTP.
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Ebbinghaus, H. (1885).** *Memory: A Contribution to Experimental Psychology.* (Người đầu tiên khám phá và định lượng hóa Đường cong Lãng quên theo thời gian).
+- **Paus, T., et al. (2008).** *Why do we sleep? The role of Microglia in synaptic pruning.* (Khám phá về vai trò của tế bào Microglia trong việc dọn rác và cắt tỉa synapse khi ngủ - Cơ chế LRU Cache Eviction).

@@ -75,3 +75,11 @@ Mọi Kỹ sư cấp độ Principal đều sở hữu một **Thư viện Kiế
 Khi hệ thống sập lúc 3 giờ sáng, bạn không tốn tài nguyên PFC (Vỏ não Trán trước) để *nhớ* cú pháp cấu hình. Bộ nhớ sinh học đã được xả tải 100%. Bạn chỉ việc bật VSCode lên, nhấn tổ hợp phím tử thần `Ctrl + Shift + F` (Global RegEx Search) vào kho thư viện của chính mình. Câu trả lời bung ra trong 5 mili-giây. Bạn gõ lệnh. Hệ thống hồi sinh. 
 
 Đó không phải là trí nhớ bẩm sinh. Đó là một Cyborg - sự kết nạp cơ học hoàn mỹ giữa Sức mạnh Tính toán Song song của Não sinh lý và Khả năng Lưu trữ Đồ thị Bất tử của Phần cứng Silicon.
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Clark, A., & Chalmers, D. (1998).** *The Extended Mind.* Analysis, 58(1), 7-19. (Cơ sở triết học thần kinh về việc xả tải nhận thức ra môi trường vật lý ngoại vi).
+- **Ahrens, S. (2017).** *How to Take Smart Notes.* (Giải phẫu hệ thống Graph Database phi tuyến tính *Zettelkasten* của Niklas Luhmann).
+- **Forte, T. (2022).** *Building a Second Brain.* Atria Books. (Khung thiết kế kiến trúc vòng đời dữ liệu C.O.D.E và cấu trúc lưu trữ hành động P.A.R.A).
+- **Shannon, C. E. (1948).** *A Mathematical Theory of Communication.* (Định luật nền tảng của thuật toán nén thông tin, nén nhiễu (noise) và khái niệm Entropy để tối ưu hóa tri thức cốt lõi).

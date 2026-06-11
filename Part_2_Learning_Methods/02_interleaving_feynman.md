@@ -62,3 +62,9 @@ Kết hợp Interleaving và Kỹ thuật Feynman, bạn sẽ có một bộ vi 
 
 1. **Khắc phục lỗi giải thích Docker:** Bằng kỹ thuật Feynman, bạn sẽ nói lại với sếp Founder: *"Anh tưởng tượng máy chủ của mình như một chiếc tàu thủy chở hàng. Ngày xưa, hàng hóa (phần mềm) cứ vứt lộn xộn trên boong tàu. Rượu vang vỡ chảy vào thùng gạo, gây ra lỗi xung đột. Docker giống như việc anh nhét tất cả hàng hóa vào các **Thùng Container** bằng thép. Thùng rượu và thùng gạo bị cách ly hoàn toàn, không bao giờ chạm vào nhau. Nhờ vậy, anh có thể xếp hàng ngàn container lên tàu mà không sợ sập, và có thể bê cái container đó quăng sang bất kỳ chiếc tàu nào khác trên thế giới mà nó vẫn hoạt động y chang."* (Sếp hiểu ngay lập tức -> LTP được củng cố vĩnh viễn trong não bạn).
 2. **Cấu hình Interleaving cho LeetCode:** Thay vì cày 50 bài thuật toán Array liên tiếp (Blocked Practice). Hãy thiết lập bộ lọc ngẫu nhiên: 1 bài Array, 1 bài Tree, 1 bài Dynamic Programming. Ban đầu, điểm số của bạn sẽ tụt thê thảm, não bộ sẽ gào thét vì mệt mỏi. Chúc mừng, đó chính là tiếng thét của dòng điện đang khó nhọc xuyên thủng màng tế bào, ép nhân tế bào sản xuất thêm thụ thể AMPA. Sự khó nhọc (Friction) sinh ra Trí nhớ Dài hạn.
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Feynman, R. P. (1985).** *Surely You're Joking, Mr. Feynman!* (Phương pháp chưng cất và giải thích kiến thức bằng ngôn ngữ nguyên thủy để lột trần Illusion of Competence).
+- **Rohrer, D. (2012).** *Interleaving Helps Students Distinguish Among Similar Concepts.* Educational Psychology Review. (Sức mạnh của việc học đan xen, cơ chế "Gây nhiễu có chủ đích" tương đương với Gradient Descent trong AI).

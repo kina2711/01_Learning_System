@@ -73,3 +73,9 @@ Thiên tài không phải là bẩm sinh. Thiên tài (ở mức độ vật lý
 1. **Khối Block 90 Phút (The 90-Minute Ultradian Rhythm):** Sinh lý học con người không thể duy trì điện thế liên tục quá lâu do cạn kiệt Neurotransmitters (như Dopamine và Acetylcholine). Một session Deep Work lý tưởng kéo dài 90 phút. Sau 90 phút, hãy đứng dậy, để hệ thống kích hoạt DMN (Default Mode Network) dọn dẹp rác bộ nhớ và khôi phục nồng độ chất hóa học.
 2. **Khóa Mạng (Zero-Distraction Environment):** Tắt toàn bộ Notification điện thoại. Đóng mọi tab không liên quan. Bật chế độ "Do Not Disturb" trên Slack. Mỗi cái ping là một mũi tên độc bắn thẳng vào ổ khóa NMDA của bạn, giết chết quá trình LTP. 
 3. **Thoát khỏi Ảo tưởng Đa nhiệm (Kill the Multitasking Myth):** Nếu bạn đang code, đừng review Pull Request. Nếu đang review Pull Request, đừng code. Đừng ép bộ não bạn phải chịu đựng cái giá Context Switching (Overhead Cost) khổng lồ. Hãy nhớ: Mọi dòng code vĩ đại trong lịch sử phần mềm đều được sinh ra từ trạng thái Deep Work. 
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Newport, C. (2016).** *Deep Work: Rules for Focused Success in a Distracted World.* Grand Central Publishing. (Phân tích chi phí Overhead cực độ của hành vi Context Switching).
+- **Posner, M. I., & Petersen, S. E. (1990).** *The Attention System of the Human Brain.* Annual Review of Neuroscience. (Giải phẫu 3 mạng lưới sự chú ý: Alerting, Orienting, và Executive Control).

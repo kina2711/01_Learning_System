@@ -42,3 +42,25 @@ Nguyên lý xả tải CPU (Working Memory) để bộ não tập trung vào thu
 ---
 
 > **Nghi thức Khởi động (Boot Sequence):** Hãy bắt đầu đọc từ Chương 1. Mọi kỹ năng mã hóa (Coding) hay thiết kế hệ thống (System Design) mà bạn thực thi sau này sẽ hoàn toàn phụ thuộc vào việc cái Hệ điều hành Nhận thức (Cognitive OS) này được cấu hình tốt đến mức nào.
+
+---
+
+## 📚 Tài liệu Tham khảo (References & Bibliographies)
+
+Hệ điều hành nhận thức này không phải là sản phẩm của trí tưởng tượng. Nó được tổng hợp, biên dịch và ánh xạ trực tiếp từ các công trình nghiên cứu hàn lâm và nguyên lý kỹ thuật kinh điển dưới đây:
+
+**1. Khoa học Thần kinh & Nhận thức (Neuroscience & Cognitive Psychology)**
+- **Brown, P. C., Roediger, H. L., & McDaniel, M. A. (2014).** *Make It Stick: The Science of Successful Learning.* Belknap Press. (Nền tảng cho thuật toán Active Recall và Spaced Repetition).
+- **Kahneman, D. (2011).** *Thinking, Fast and Slow.* Farrar, Straus and Giroux. (Giải phẫu kiến trúc System 1 / System 2 và Cơ chế cướp quyền của Amygdala).
+- **Sweller, J. (1988).** *Cognitive Load During Problem Solving: Effects on Learning.* Cognitive Science. (Lý thuyết cốt lõi về Tải lượng Nhận thức và giới hạn băng thông Working Memory).
+
+**2. Quản trị Tri thức & Khoa học Thông tin (Knowledge Management & Information Theory)**
+- **Forte, T. (2022).** *Building a Second Brain: A Proven Method to Organize Your Digital Life and Unlock Your Creative Potential.* Atria Books. (Khung thiết kế kiến trúc C.O.D.E và P.A.R.A).
+- **Ahrens, S. (2017).** *How to Take Smart Notes.* (Giải phẫu hệ thống Graph Database *Zettelkasten* của Niklas Luhmann).
+- **Clark, A., & Chalmers, D. (1998).** *The Extended Mind.* Analysis, 58(1), 7-19. (Cơ sở triết học thần kinh về Cỗ máy Turing và việc xả tải nhận thức ra ổ cứng ngoại vi).
+- **Shannon, C. E. (1948).** *A Mathematical Theory of Communication.* Bell System Technical Journal. (Định luật nền tảng của thuật toán nén thông tin và khái niệm Entropy).
+
+**3. Kỹ nghệ & Tư duy Hệ thống (Engineering & Systems Design)**
+- **Newport, C. (2016).** *Deep Work: Rules for Focused Success in a Distracted World.* Grand Central Publishing. (Phân tích chi phí Overhead tàn khốc của hành vi Context Switching).
+- **Spolsky, J. (2002).** *The Law of Leaky Abstractions.* Joel on Software. (Định luật rò rỉ của mọi lớp trừu tượng trong Khoa học Máy tính - Nền tảng của First Principles Thinking).
+- **Wiener, N. (1948).** *Cybernetics: Or Control and Communication in the Animal and the Machine.* (Lý thuyết Hệ thống Điều khiển học và các Vòng lặp phản hồi âm/dương).

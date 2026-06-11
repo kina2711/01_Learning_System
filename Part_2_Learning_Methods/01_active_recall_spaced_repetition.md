@@ -68,3 +68,9 @@ Với tư cách là một Kỹ sư Dữ liệu hoặc Kiến trúc sư Hệ th�
 - **Flashcard Code:** Đừng viết thẻ bắt bạn nhớ "đoạn code dài 10 dòng". Hãy viết thẻ bắt bạn nhớ "Hàm nào trong Python dùng để nối các list?".
 
 Một kỹ sư duy trì thói quen review Anki 15 phút mỗi ngày sẽ xây dựng được một thư viện RAM (Working Memory mở rộng) vô song. Khi hệ thống production gặp sự cố, thay vì mất 20 phút tra Google để nhớ ra lệnh phân tích log của Linux, họ gõ `awk '{print $1}'` trong vòng 3 giây. Đó là sức mạnh của Spaced Repetition.
+
+
+---
+## 📚 Tài liệu Tham khảo
+- **Brown, P. C., Roediger, H. L., & McDaniel, M. A. (2014).** *Make It Stick: The Science of Successful Learning.* Belknap Press. (Chứng minh sự thất bại của việc đọc thụ động và sức mạnh của Truy xuất Chủ động).
+- **Karpicke, J. D., & Roediger, H. L. (2008).** *The Critical Importance of Retrieval for Learning.* Science. (Thuật toán Spaced Repetition và tác động của nó tới đường cong Ebbinghaus).
