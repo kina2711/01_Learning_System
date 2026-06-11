@@ -49,18 +49,26 @@ Nguyên lý xả tải CPU (Working Memory) để bộ não tập trung vào thu
 
 Hệ điều hành nhận thức này không phải là sản phẩm của trí tưởng tượng. Nó được tổng hợp, biên dịch và ánh xạ trực tiếp từ các công trình nghiên cứu hàn lâm và nguyên lý kỹ thuật kinh điển dưới đây:
 
-**1. Khoa học Thần kinh & Nhận thức (Neuroscience & Cognitive Psychology)**
-- **Brown, P. C., Roediger, H. L., & McDaniel, M. A. (2014).** *Make It Stick: The Science of Successful Learning.* Belknap Press. (Nền tảng cho thuật toán Active Recall và Spaced Repetition).
-- **Kahneman, D. (2011).** *Thinking, Fast and Slow.* Farrar, Straus and Giroux. (Giải phẫu kiến trúc System 1 / System 2 và Cơ chế cướp quyền của Amygdala).
-- **Sweller, J. (1988).** *Cognitive Load During Problem Solving: Effects on Learning.* Cognitive Science. (Lý thuyết cốt lõi về Tải lượng Nhận thức và giới hạn băng thông Working Memory).
+**1. Khoa học Thần kinh & Phân tử (Neuroscience & Molecular Biology)**
+- **Kandel, E. R. (2001).** *The Molecular Biology of Memory Storage: A Dialogue Between Genes and Synapses.* Science. (Nghiên cứu Nobel về Sinh lý học và Sinh học phân tử của Neuroplasticity).
+- **Hebb, D. O. (1949).** *The Organization of Behavior.* (Định luật Hebbian: "Neurons that fire together, wire together" - Cốt lõi của mạng nơ-ron).
+- **Tononi, G., & Cirelli, C. (2014).** *Sleep and the Price of Plasticity.* Neuron. (Thuyết Cân bằng Nội môi Synapse - SHY về cơ chế dọn rác Microglia).
+- **LeDoux, J. (1996).** *The Emotional Brain.* (Khám phá quá trình cướp quyền điều khiển của Hạch hạnh nhân - Amygdala).
 
-**2. Quản trị Tri thức & Khoa học Thông tin (Knowledge Management & Information Theory)**
-- **Forte, T. (2022).** *Building a Second Brain: A Proven Method to Organize Your Digital Life and Unlock Your Creative Potential.* Atria Books. (Khung thiết kế kiến trúc C.O.D.E và P.A.R.A).
-- **Ahrens, S. (2017).** *How to Take Smart Notes.* (Giải phẫu hệ thống Graph Database *Zettelkasten* của Niklas Luhmann).
-- **Clark, A., & Chalmers, D. (1998).** *The Extended Mind.* Analysis, 58(1), 7-19. (Cơ sở triết học thần kinh về Cỗ máy Turing và việc xả tải nhận thức ra ổ cứng ngoại vi).
-- **Shannon, C. E. (1948).** *A Mathematical Theory of Communication.* Bell System Technical Journal. (Định luật nền tảng của thuật toán nén thông tin và khái niệm Entropy).
+**2. Tâm lý học Nhận thức & Phương pháp Học tập (Cognitive Psychology)**
+- **Kahneman, D. (2011).** *Thinking, Fast and Slow.* (Cấu trúc System 1 và System 2, Thiên kiến Xác nhận).
+- **Sweller, J. (1988).** *Cognitive Load During Problem Solving.* Cognitive Science. (Thuyết Tải lượng Nhận thức, giới hạn Working Memory).
+- **Brown, P. C. et al. (2014).** *Make It Stick.* (Đập tan ảo giác học tập thụ động, sức mạnh của Truy xuất Chủ động).
+- **Ebbinghaus, H. (1885).** *Memory: A Contribution to Experimental Psychology.* (Toán học hóa Đường cong Lãng quên).
 
-**3. Kỹ nghệ & Tư duy Hệ thống (Engineering & Systems Design)**
-- **Newport, C. (2016).** *Deep Work: Rules for Focused Success in a Distracted World.* Grand Central Publishing. (Phân tích chi phí Overhead tàn khốc của hành vi Context Switching).
-- **Spolsky, J. (2002).** *The Law of Leaky Abstractions.* Joel on Software. (Định luật rò rỉ của mọi lớp trừu tượng trong Khoa học Máy tính - Nền tảng của First Principles Thinking).
-- **Wiener, N. (1948).** *Cybernetics: Or Control and Communication in the Animal and the Machine.* (Lý thuyết Hệ thống Điều khiển học và các Vòng lặp phản hồi âm/dương).
+**3. Quản trị Tri thức & Khoa học Thông tin (Knowledge Management & Info Theory)**
+- **Shannon, C. E. (1948).** *A Mathematical Theory of Communication.* (Định luật Nén thông tin và giới hạn Entropy).
+- **Clark, A., & Chalmers, D. (1998).** *The Extended Mind.* (Thuyết Tâm trí Mở rộng, cơ sở triết học của Xả tải nhận thức).
+- **Ahrens, S. (2017).** *How to Take Smart Notes.* (Giải phẫu hệ thống mạng Đồ thị phi tuyến tính Zettelkasten).
+- **Forte, T. (2022).** *Building a Second Brain.* (Kiến trúc vòng đời dữ liệu C.O.D.E và cấu trúc thực thi P.A.R.A).
+
+**4. Kỹ nghệ Hệ thống & Khoa học Máy tính (Systems Engineering & CS)**
+- **Papert, S. (1980).** *Mindstorms: Children, Computers, and Powerful Ideas.* (Thuyết Kiến tạo - Constructionism trong Khoa học Máy tính).
+- **Chikofsky, E. J., & Cross, J. H. (1990).** *Reverse Engineering and Design Recovery.* IEEE. (Định nghĩa chuẩn mực Dịch ngược kiến trúc).
+- **Spolsky, J. (2002).** *The Law of Leaky Abstractions.* (Định luật Rò rỉ của mọi lớp trừu tượng - Buộc kỹ sư đào xuống First Principles).
+- **Wiener, N. (1948).** *Cybernetics: Or Control and Communication in the Animal and the Machine.* (Thuyết Điều khiển học và Vòng lặp Hệ thống).
